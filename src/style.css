@@ -1,0 +1,13 @@
+:root {
+  --color-primary: #0d6efd;
+  --color-primary-dark: #0a58ca;
+  --color-text-dark: #333333;
+  --color-text-light: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.1);
+  --bg-glass-hover: rgba(255, 255, 255, 0.15);
+  --border-glass: rgba(255, 255, 255, 0.2);
+  --shadow-glass: rgba(0, 0, 0, 0.15);
+  --color-icon: rgba(0, 0, 0, 0.4);
+  --color-primary-hover: #0b5ed7;
+  --color-primary-active: #04419c;
+}
